@@ -146,4 +146,22 @@ nav ul li a:hover {
   color: #2563EB;
   margin-top: 10px;
 }
+.cart-section, .checkout {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
 
